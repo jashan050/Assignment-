@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Hospital Form</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #f1f1f1;
+    }
+    .form-box {
+      background: #fff;
+      width: 300px;
+      margin: 50px auto;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 8px gray;
+    }
+    .form-box h2 {
+      text-align: center;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 6px;
+      margin-top: 5px;
+    }
+    button {
+      margin-top: 15px;
+      width: 100%;
+      padding: 8px;
+      background: green;
+      color: white;
+      border: none;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="form-box">
+    <h2>Hospital Form</h2>
+    <form>
+      <label>Full Name:</label>
+      <input type="text" required>
+
+      <label>Age:</label>
+      <input type="number" required>
+
+      <label>Gender:</label>
+      <select required>
+        <option value="">Select</option>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+      </select>
+
+      <label>Contact:</label>
+      <input type="tel" required>
+
+      <label>Symptoms:</label>
+      <textarea rows="2" required></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+</body>
+</html>
